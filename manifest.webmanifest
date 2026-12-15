@@ -1,0 +1,16 @@
+{
+  "name": "생산량·생산비중 추이 계산기",
+  "short_name": "생산량 계산기",
+  "description": "ERP 또는 직접 입력 자료를 이용한 생산량·생산비중 추이 계산기",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#f4f7fa",
+  "theme_color": "#12304a",
+  "icons": [
+    {"src":"./icons/icon-192.svg","sizes":"192x192","type":"image/svg+xml","purpose":"any maskable"},
+    {"src":"./icons/icon-512.svg","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
